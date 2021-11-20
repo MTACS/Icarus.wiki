@@ -1,3 +1,3 @@
-# Translations
+# Home
 
-- (Adding a language)[]
+- [Adding a language]()
