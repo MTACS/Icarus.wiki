@@ -1,3 +1,3 @@
 # Home
 
-- [Adding a language]()
+- [Adding a language](https://github.com/MTACS/Icarus/wiki/Translations)
